@@ -8,7 +8,7 @@ short enough to get in two seconds. Top 5 paid from a $2 pool.
 Entry fee verified null in the requirements before building.
 
 Entry text:
-> Sorry I'm late. I took my grandpa's famous 1974 shortcut; it's a lake now, and Dale's tractor only goes 4 mph.
+> Sorry I'm late — I took Grandpa's famous 1974 shortcut. It's a lake now, and Dale's tractor tops out at 4 mph.
 
 ## How it was built
 - Read the bounty requirements and the kit RULES.txt gate and judge brief.
