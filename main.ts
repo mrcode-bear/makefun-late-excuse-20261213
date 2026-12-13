@@ -5,10 +5,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // First draft dragged in a tow truck and a long explanation; revised
-// down to the lake and Dale's 4 mph tractor so the joke lands in two
-// seconds, with the date doing the specific-and-absurd work.
+// down to the lake and Dale's tractor so the joke lands in two
+// seconds, with the date doing the specific-and-absurd work. Second
+// pass after running it: split into three short beats and swapped
+// "only goes" for "tops out at" so the tractor sounds proud of 4 mph.
 const LINE =
-  "Sorry I'm late. I took my grandpa's famous 1974 shortcut; it's a lake now, and Dale's tractor only goes 4 mph.";
+  "Sorry I'm late — I took Grandpa's famous 1974 shortcut. It's a lake now, and Dale's tractor tops out at 4 mph.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
